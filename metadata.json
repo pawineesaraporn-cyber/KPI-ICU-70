@@ -1,0 +1,6 @@
+{
+  "name": "ICU KPI Pulse — รพ.ราชธานีหนองแค",
+  "description": "ระบบติดตามและบันทึกตัวชี้วัดคุณภาพรายเดือนและรายปี แผนกผู้ป่วยวิกฤต (ICU) โรงพยาบาลราชธานีหนองแค แยกตามสิทธิ์การรักษา ประกันสังคม เงินสด และ UCEP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
